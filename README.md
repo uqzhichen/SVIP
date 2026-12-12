@@ -48,10 +48,12 @@ All experiments are tested with a single NVIDIA RTX 3090 GPU.
 
 # :hotsprings: Data Preparation
 
+All checkpoints, data split/meta files and pre-trained weights are hosted on Zenodo: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25082655.svg)](https://doi.org/10.5281/zenodo.25082655)
+
 - Dataset: please download the dataset, i.e., [CUB](http://www.vision.caltech.edu/datasets/cub_200_2011/), [AWA2](https://cvml.ist.ac.at/AwA2/), [SUN](https://groups.csail.mit.edu/vision/SUN/hierarchy.html), and put the datasets in *./data/* folder
-- Data split and meta data: please download the [info-files](https://drive.google.com/file/d/1j7bHCOOR6Rug106UkPFhQLirDjYBo--z/view?usp=sharing) folder and place it in *./info-files/*.
+- Data split and meta data: please download the [info-files.zip](https://zenodo.org/records/25082655/files/info-files.zip?download=1) and unzip it into *./info-files/*.
 - attribute w2v: use scripts in *./tools* to generate attribute w2v and place in *./attribute/w2v* folder.
-- Pre-trained models: please download the [pre-trained models](https://drive.google.com/file/d/1o1HRM8ZNnIp9CLPH0Y0E6W1N4xsr786c/view?usp=sharing) and place it in *./pretrained_models/*.
+- Pre-trained models: please download the [pre-trained ViT weights](https://zenodo.org/records/25082655/files/vit_base_patch16_224.pth?download=1) and place it in *./pretrained_models/*.
 
 # :bar_chart: Main Results
 
@@ -59,9 +61,9 @@ We provide the trained ZSL model checkpoints for three datasets as follows:
 
  Dataset         | ZSL Accuracy |  Download link | GZSL Accuracy |  Download link | 
  |  ----  |--------------| ----  |---------------| ----  |
-| CUB          | 79.8         |[Download](https://drive.google.com/file/d/1c6LxGBy1S_FknHJQ1T_d-kvr4Y90SF0R/view?usp=sharing) | 75.0          | [Download](https://drive.google.com/file/d/1c6LxGBy1S_FknHJQ1T_d-kvr4Y90SF0R/view?usp=sharing)
-| AWA2         | 69.8         |[Download](https://drive.google.com/file/d/1E1mfEDancvDmZulsAOgMpf97isWJ113_/view?usp=sharing) | 74.9          | [Download](https://drive.google.com/file/d/1E1mfEDancvDmZulsAOgMpf97isWJ113_/view?usp=sharing)
-| SUN          | 71.6         |[Download](https://drive.google.com/file/d/12_h1a4n5uzAjBTv3KUnxOKDLu7yGbqBz/view?usp=sharing) | 50.7          | [Download](https://drive.google.com/file/d/12_h1a4n5uzAjBTv3KUnxOKDLu7yGbqBz/view?usp=sharing)
+| CUB          | 79.8         |[Download](https://zenodo.org/records/25082655/files/CUB_ckpt.pth?download=1) | 75.0          | [Download](https://zenodo.org/records/25082655/files/CUB_ckpt.pth?download=1)
+| AWA2         | 69.8         |[Download](https://zenodo.org/records/25082655/files/AWA2_ckpt.pth?download=1) | 74.9          | [Download](https://zenodo.org/records/25082655/files/AWA2_ckpt.pth?download=1)
+| SUN          | 71.6         |[Download](https://zenodo.org/records/25082655/files/SUN_ckpt.pth?download=1) | 50.7          | [Download](https://zenodo.org/records/25082655/files/SUN_ckpt.pth?download=1)
 
 
 # License
